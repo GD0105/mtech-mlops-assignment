@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/admin/Documents/GitHub/mtech-mlops-assignment/mlruns/107675057324797419/models/m-d7ac9bd45ba7446bb44c8747162d6d76/artifacts
+creation_timestamp: 1754815473275
+experiment_id: '107675057324797419'
+last_updated_timestamp: 1754815479721
+model_id: m-d7ac9bd45ba7446bb44c8747162d6d76
+model_type: null
+name: LogisticRegression
+source_run_id: f63c1ce52d4148c4a09b763d77b9a31a
+status: 2
+status_message: null

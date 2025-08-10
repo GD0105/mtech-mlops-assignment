@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+mlflow
+flask
+gunicorn
+dvc
+sqlalchemy
+joblib
+prometheus-client
+python-dotenv
+pytest
+flake8

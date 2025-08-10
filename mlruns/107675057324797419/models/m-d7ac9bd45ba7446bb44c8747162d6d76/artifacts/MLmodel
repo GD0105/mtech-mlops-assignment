@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/admin/Documents/GitHub/mtech-mlops-assignment/mlruns/107675057324797419/models/m-d7ac9bd45ba7446bb44c8747162d6d76/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+mlflow_version: 3.2.0
+model_id: m-d7ac9bd45ba7446bb44c8747162d6d76
+model_size_bytes: 1001
+model_uuid: m-d7ac9bd45ba7446bb44c8747162d6d76
+prompts: null
+run_id: f63c1ce52d4148c4a09b763d77b9a31a
+utc_time_created: '2025-08-10 08:44:33.308220'

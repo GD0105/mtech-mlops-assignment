@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/admin/Documents/GitHub/mtech-mlops-assignment/mlruns/107675057324797419/9db5c7a116a54492a656d78e8a7cbff4/artifacts
+end_time: 1754819973005
+entry_point_name: ''
+experiment_id: '107675057324797419'
+lifecycle_stage: active
+run_id: 9db5c7a116a54492a656d78e8a7cbff4
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754819969363
+status: 3
+tags: []
+user_id: admin

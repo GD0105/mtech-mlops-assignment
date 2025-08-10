@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/admin/Documents/GitHub/mtech-mlops-assignment/mlruns/107675057324797419/7ade10f3beb7426b8e28a17cc00500ef/artifacts
+end_time: 1754819969359
+entry_point_name: ''
+experiment_id: '107675057324797419'
+lifecycle_stage: active
+run_id: 7ade10f3beb7426b8e28a17cc00500ef
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754819964647
+status: 3
+tags: []
+user_id: admin
